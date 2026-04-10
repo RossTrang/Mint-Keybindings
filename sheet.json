@@ -3,7 +3,7 @@
 	"description": "Linux Mint Shortcuts",
 	"author": "RossTrang",
 	"email": "",
-	"repository": "",
+	"repository": "https://github.com/RossTrang/Mint-Keybindings",
 	"version": "0.1",
 	"sections": {
 		"Navigation": {
