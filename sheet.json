@@ -108,28 +108,28 @@
 				"code": "Alt + Space"
 			}
 		},
-		"Launchers": {
+		"Terminal": {
 			"Launch Terminal": {
 				"description": "Start a terminal session",
 				"code": "Ctrl + Alt + T"
 			},
-			"Open New Tab (Terminal)": {
+			"Open New Tab": {
 				"description": "Open a new tab",
 				"code": "Shift + Ctrl + T"
 			},
-			"Next / Previous Tab (Terminal / Nemo)": {
+			"Next / Previous Tab": {
 				"description": "Navigate between tabs",
 				"code": "Ctrl + PgDn / PgUp"
 			},
-			"Move Tab Left / Right (Terminal / Nemo)": {
+			"Move Tab Left / Right": {
 				"description": "Rearrange the tabs",
 				"code": "Shift + Ctrl + PgUp / PgDn"
 			},
-			"Close Tab (Terminal)": {
+			"Close Tab": {
 				"description": "Close current tab",
 				"code": "Shift + Ctrl + W"
 			},
-			"Search (Terminal)": {
+			"Search": {
 				"description": "Search",
 				"code": "Shift + Ctrl + F"
 			},
@@ -141,14 +141,16 @@
 				"description": "Clear highlight",
 				"code": "Shift + Ctrl + J"
 			},
-			"Open New Window (Terminal)": {
+			"Open New Window": {
 				"description": "Open new terminal window",
 				"code": "Shift + Ctrl + N"
 			},
-			"Close Window (Terminal)": {
+			"Close Window": {
 				"description": "Close current terminal",
 				"code": "Shift + Ctrl + Q"
-			},
+			}
+		},
+		"Nemo": {
 			"Launch File Explorer": {
 				"description": "Open home folder",
 				"code": "Super + E"
@@ -197,19 +199,27 @@
 				"description": "Switch to icon view",
 				"code": "Ctrl + 1 / 2"
 			},
-			"Open New Tab (Nemo)": {
+			"Open New Tab": {
 				"description": "Open a new file explorer tab",
 				"code": "Ctrl + T"
 			},
-			"Open New Window (Nemo)": {
+			"Next / Previous Tab ": {
+				"description": "Navigate between tabs",
+				"code": "Ctrl + PgDn / PgUp"
+			},
+			"Move Tab Left / Right": {
+				"description": "Rearrange the tabs",
+				"code": "Shift + Ctrl + PgUp / PgDn"
+			},
+			"Open New Window": {
 				"description": "Open a new file explorer window",
 				"code": "Ctrl + N"
 			},
-			"Close Tab / Window (Nemo)": {
+			"Close Tab / Window": {
 				"description": "Close current tab or window",
 				"code": "Ctrl + W"
 			},
-			"Close All Windows (Nemo)": {
+			"Close All Windows": {
 				"description": "Close all file explorer windows",
 				"code": "Ctrl + Q"
 			},
@@ -217,6 +227,7 @@
 				"description": "Open list of Nemo keybindings",
 				"code": "Ctrl + F1"
 			}
+		
 		},
 		"System": {
 			"Lock Screen": {
