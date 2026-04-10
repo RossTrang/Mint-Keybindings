@@ -1,0 +1,290 @@
+{
+	"name": "Mint",
+	"description": "Linux Mint Shortcuts",
+	"author": "RossTrang",
+	"email": "",
+	"repository": "",
+	"version": "0.1",
+	"sections": {
+		"Navigation": {
+			"Show Window Selection Overview": {
+				"description": "Display Expo view of all open windows",
+				"code": "Ctrl + Alt + Down"
+			},
+			"Show Workspace Selection Overview": {
+				"description": "Display Expo view of all workspaces",
+				"code": "Ctrl + Alt + Up"
+			},
+			"Go To Next / Previous Workspace": {
+				"description": "Switch to the previous workspace",
+				"code": "Ctrl + Alt + Right / Left"
+			},
+			"App Switcher": {
+				"description": "Cycle through open windows",
+				"code": "Alt + Tab"
+			},
+			"App Switcher (Reverse)": {
+				"description": "Cycle backwards through open windows",
+				"code": "Shift + Alt + Tab"
+			},
+			"App Switcher (Workspaces)": {
+				"description": "Cycle through open windows from all workspaces",
+				"code": "Ctrl + Alt + Tab"
+			},
+			"App Switcher (Same App)": {
+				"description": "Cycle through open instances of the same app",
+				"code": "Alt + AboveTab"
+			},
+			"Show Desktop": {
+				"description": "Show Desktop",
+				"code": "Super + D"
+			},
+			"Show Desklets": {
+				"description": "Show Desklets",
+				"code": "Super + S"
+			}
+		},
+		"Screenshots & Recording": {
+			"Toggle Screen Recording": {
+				"description": "Toggle desktop recording (must restart Cinnamon)",
+				"code": "Shift + Ctrl + Alt + R"
+			},
+			"Capture Area": {
+				"description": "Screenshot an area of the screen",
+				"code": "Shift + PrtScr"
+			},
+			"Capture Window": {
+				"description": "Screenshot of the active window",
+				"code": "Alt + PrtScr"
+			},
+			"Capture Screen": {
+				"description": "Take a screenshot",
+				"code": "PrtScr"
+			},
+			"Capture Area To Clipboard": {
+				"description": "Copy screenshot an area to the clipboard",
+				"code": "Shift + Ctrl + PrtScr"
+			},
+			"Capture Window To Clipboard": {
+				"description": "Copy screenshot active window to the clipboard",
+				"code": "Ctrl + Alt + PrtScr"
+			},
+			"Capture Screen To Clipboard": {
+				"description": "Copy screenshot to the clipboard",
+				"code": "Ctrl + PrtScr"
+			}
+		},
+		"Windows": {
+			"Push Tile Left / Right / Up / Down": {
+				"description": "Move window to left side",
+				"code": "Super + Left / Right / Up / Down"
+			},
+			"Move To Workspace (Left / Right / Above / Below": {
+				"description": "Move the window to another workspace",
+				"code": "Shift + Ctrl + Alt + Left / Right / Up / Down"
+			},
+			"Move To Monitor (Left / Right / Above / Below)": {
+				"description": "Move the window to another monitor",
+				"code": "Shift + Super + Left / Right / Up / Down"
+			},
+			"Close Window": {
+				"description": "Close the window",
+				"code": "Alt + F4"
+			},
+			"Move Window": {
+				"description": "Move window",
+				"code": "Alt + F7"
+			},
+			"Resize Window": {
+				"description": "Resize window",
+				"code": "Alt + F8"
+			},
+			"Toggle Maximise": {
+				"description": "Toggle maximisation state",
+				"code": "Alt + F10"
+			},
+			"Activate Window Menu": {
+				"description": "Show window menu",
+				"code": "Alt + Space"
+			}
+		},
+		"Launchers": {
+			"Launch Terminal": {
+				"description": "Start a terminal session",
+				"code": "Ctrl + Alt + T"
+			},
+			"Open New Tab (Terminal)": {
+				"description": "Open a new tab",
+				"code": "Shift + Ctrl + T"
+			},
+			"Next / Previous Tab (Terminal / Nemo)": {
+				"description": "Navigate between tabs",
+				"code": "Ctrl + PgDn / PgUp"
+			},
+			"Move Tab Left / Right (Terminal / Nemo)": {
+				"description": "Rearrange the tabs",
+				"code": "Shift + Ctrl + PgUp / PgDn"
+			},
+			"Close Tab (Terminal)": {
+				"description": "Close current tab",
+				"code": "Shift + Ctrl + W"
+			},
+			"Search (Terminal)": {
+				"description": "Search",
+				"code": "Shift + Ctrl + F"
+			},
+			"Find Next / Previous": {
+				"description": "Find next instance of search term",
+				"code": "Shift + Ctrl + G / H"
+			},
+			"Clear Highlight": {
+				"description": "Clear highlight",
+				"code": "Shift + Ctrl + J"
+			},
+			"Open New Window (Terminal)": {
+				"description": "Open new terminal window",
+				"code": "Shift + Ctrl + N"
+			},
+			"Close Window (Terminal)": {
+				"description": "Close current terminal",
+				"code": "Shift + Ctrl + Q"
+			},
+			"Launch File Explorer": {
+				"description": "Open home folder",
+				"code": "Super + E"
+			},
+			"Navigate Back / Forward": {
+				"description": "Go back",
+				"code": "Alt + Left / Right"
+			},
+			"Navigate Up": {
+				"description": "Go up a directory",
+				"code": "Alt + Up"
+			},
+			"Navigate Home": {
+				"description": "Go to Home directory",
+				"code": "Alt + Home"
+			},
+			"Create New Folder": {
+				"description": "Create a new directory",
+				"code": "Shift + Ctrl + N"
+			},
+			"Rename": {
+				"description": "Rename current file or directory",
+				"code": "F2"
+			},
+			"Search": {
+				"description": "Search file system",
+				"code": "Ctrl + F"
+			},
+			"Open Item Location (Search Results)": {
+				"description": "Open searched file location",
+				"code": "Ctrl + Alt + O"
+			},
+			"Select Items Matching...": {
+				"description": "Selection based on pattern",
+				"code": "Ctrl + S"
+			},
+			"Invert Selection": {
+				"description": "Invert selection",
+				"code": "Shift + Ctrl + I"
+			},
+			"Show Hidden": {
+				"description": "Show hidden files and directories",
+				"code": "Ctrl + H"
+			},
+			"Icon / List View": {
+				"description": "Switch to icon view",
+				"code": "Ctrl + 1 / 2"
+			},
+			"Open New Tab (Nemo)": {
+				"description": "Open a new file explorer tab",
+				"code": "Ctrl + T"
+			},
+			"Open New Window (Nemo)": {
+				"description": "Open a new file explorer window",
+				"code": "Ctrl + N"
+			},
+			"Close Tab / Window (Nemo)": {
+				"description": "Close current tab or window",
+				"code": "Ctrl + W"
+			},
+			"Close All Windows (Nemo)": {
+				"description": "Close all file explorer windows",
+				"code": "Ctrl + Q"
+			},
+			"List Shortcuts": {
+				"description": "Open list of Nemo keybindings",
+				"code": "Ctrl + F1"
+			}
+		},
+		"System": {
+			"Lock Screen": {
+				"description": "Lock screen",
+				"code": "Ctrl + Alt + L"
+			},
+			"Log Out": {
+				"description": "Log out",
+				"code": "Ctrl + Alt + Delete"
+			},
+			"Shut Down": {
+				"description": "Shut down",
+				"code": "Ctrl + Alt + End"
+			},
+			"Restart Cinnamon": {
+				"description": "Restart display manager",
+				"code": "Ctrl + Alt + Esc"
+			},
+			"Re-detect Displays": {
+				"description": "Re-detect display devices",
+				"code": "Super + P"
+			},
+			"Lock Orientation": {
+				"description": "Lock screen orientation",
+				"code": "Super + O"
+			}
+		},
+		"Misc.": {
+			"Zoom In / Out": {
+				"description": "Zoom in or out",
+				"code": "Alt + Super + + / -"
+			},
+			"Show Notifications": {
+				"description": "Open notifications widget",
+				"code": "Super + N"
+			},
+			"Clear Notifications": {
+				"description": "Clear notifications",
+				"code": "Shift + Super + C"
+			},
+			"Show Calendar": {
+				"description": "Open calendar widget",
+				"code": "Super + C"
+			},
+			"Show Cheaty": {
+				"description": "Open Cheaty menu",
+				"code": "Super + M"
+			},
+			"Show Network Manager": {
+				"description": "Open network widget",
+				"code": "Shift + Super + N"
+			},
+			"Show Sound": {
+				"description": "Open sound widget",
+				"code": "Shift + Super + S"
+			},
+			"Toggle Screen Reader": {
+				"description": "Turn screen reader on or off",
+				"code": "Alt + Super + S"
+			},
+			"Toggle Looking Glass": {
+				"description": "Toggle troubleshooting tool",
+				"code": "Super + L"
+			},
+			"Run": {
+				"description": "Open Run dialog",
+				"code": "Alt + F2"
+			}
+		}	
+	}
+}
