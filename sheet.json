@@ -106,6 +106,10 @@
 			"Activate Window Menu": {
 				"description": "Show window menu",
 				"code": "Alt + Space"
+			},
+			"Activate Adjacent Window (Left / Right / Above / Below / Under)":{
+				"description": "Focus Adjacent Window Spice",
+				"code": "Super + Alt + Left / Right / Up / Down / NmPad Ins"
 			}
 		},
 		"Terminal": {
